@@ -1,0 +1,44 @@
+.encabezado1{
+    color: green;
+}
+.parrafo{
+    font-style: italic;
+}
+.titulo{
+    color: red;
+    text-align: center;
+    font-size: 24px;
+}
+.caja {
+    color: yellow;
+    border: 2px  solid   blue;
+    padding: 10px;
+    margin: 15px;
+}
+#parrafo_unico{
+    color:blue;
+    font-weight: bold ;
+    border: 3px solid red;
+}
+.boton-verde{
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+    padding: 10px    20px;
+    border:white;
+}
+.centrar{
+    text-align: center;
+    border: 3px solid red;
+}
+.bordes{
+    border: 2px solid black;
+    color: gray;
+}
+.esquinas{
+    border: white;
+    border-radius: 15px;
+}
+.sombras{
+    box-shadow:5px 5px 10px gray;
+}
